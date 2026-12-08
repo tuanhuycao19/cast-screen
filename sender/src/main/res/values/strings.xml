@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ScreenMirror Phát</string>
+    <string name="accessibility_label">ScreenMirror – điều khiển từ tablet</string>
+    <string name="accessibility_description">Cho phép tablet gửi thao tác chạm và vuốt về điện thoại này khi đang phản chiếu màn hình. Ứng dụng không đọc nội dung màn hình.</string>
+</resources>
