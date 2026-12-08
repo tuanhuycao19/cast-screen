@@ -62,7 +62,7 @@ class MainActivity : ComponentActivity() {
                 var message by rememberSaveable { mutableStateOf<String?>(null) }
 
                 val current = host
-                SideEffect { setImmersive(current != null) }
+                SideEffect { applyImmersiveMode(current != null) }
                 if (current == null) {
                     ConnectScreen(
                         browser = browser,
@@ -90,7 +90,7 @@ class MainActivity : ComponentActivity() {
         super.onStop()
     }
 
-    private fun setImmersive(enabled: Boolean) {
+    private fun applyImmersiveMode(enabled: Boolean) {
         val controller = WindowCompat.getInsetsController(window, window.decorView)
         if (enabled) {
             controller.systemBarsBehavior = WindowInsetsControllerCompat.BEHAVIOR_SHOW_TRANSIENT_BARS_BY_SWIPE
